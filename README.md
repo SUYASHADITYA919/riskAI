@@ -1,5 +1,5 @@
 
-# 🚀 RiskAI — Supply Chain Risk & Signal Intelligence Platform
+#  RiskAI — Supply Chain Risk & Signal Intelligence Platform
 
 **Turning supply chain disruptions into actionable intelligence.**
 
